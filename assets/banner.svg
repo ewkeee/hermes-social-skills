@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#16213e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f3460;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#e94560;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5a623;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  
+  <!-- Decorative circles -->
+  <circle cx="100" cy="150" r="80" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.3"/>
+  <circle cx="1100" cy="150" r="80" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.3"/>
+  <circle cx="600" cy="280" r="200" fill="none" stroke="#e94560" stroke-width="1" opacity="0.1"/>
+  
+  <!-- Title -->
+  <text x="600" y="100" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="bold" fill="#ffffff">
+    Hermes Social Media Skills
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="150" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#a0a0c0">
+    中文内容流水线 · 声音建模 → 选题矩阵 → 帖子撰写 → 多平台分发
+  </text>
+  
+  <!-- Accent line -->
+  <line x1="350" y1="180" x2="850" y2="180" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Bottom text -->
+  <text x="600" y="225" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#707090">
+    voice-builder · content-ideation · social-post-writer · platform-adapter
+  </text>
+  
+  <text x="600" y="260" text-anchor="middle" font-family="monospace" font-size="14" fill="#505070">
+    hermes skills install voice-builder
+  </text>
+</svg>
