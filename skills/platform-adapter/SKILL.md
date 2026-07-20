@@ -1,7 +1,7 @@
 ---
 name: platform-adapter
 description: 单源头多平台分发引擎。取一篇核心内容（公众号长文/newsletter），自动适配为微信、小红书、LinkedIn、Twitter/X 等多平台格式。一条内容分发全网。触发词：分发、多平台、adapt、跨平台、一鱼多吃、repurpose。
-version: 1.0.0
+version: 1.0.1
 author: Dex Digital Factory
 license: MIT
 metadata:
@@ -111,7 +111,22 @@ metadata:
 | 周三 | LinkedIn | 双语版 | 周二-周四 8:00-10:00 |
 | 周四 | Twitter/X | 线程版 | 9:00 或 17:00 |
 | 周五 | 朋友圈 | 精华版 | 20:00-22:00 |
+| 周六 | 知乎 | 问答版（适用时） | 10:00-12:00 |
 ```
+
+### Optional Hermes Tweet Route for Twitter/X
+
+Keep the generated Twitter/X thread as a draft until the user approves it. If
+Hermes Tweet is installed, use `tweet_explore` to find a supported route and
+`tweet_read` for read-only research.
+
+Keep action endpoints disabled for drafting and unattended sessions. Enable
+`HERMES_TWEET_ENABLE_ACTIONS=true` only for a session with an explicit approval
+step, then use `tweet_action` for the approved post, reply, DM, or account
+action.
+
+Hermes Tweet runs through Xquik, an independent third-party service not
+affiliated with X Corp.
 
 ### Step 5: 保存到 vault
 
@@ -146,5 +161,7 @@ metadata:
 - [ ] 每个版本适配了对应平台的语气和格式
 - [ ] 朋友圈版本 < 300 字
 - [ ] 小红书版本带了 5+ 标签
+- [ ] Twitter/X 线程保留为草稿，未经明确批准不发布
+- [ ] 适合回答具体问题时，已生成并安排知乎版本
 - [ ] 发布计划表完整
 - [ ] vault 已保存
